@@ -1,0 +1,23 @@
+{
+  "slug": "liminal_instruments",
+  "name": "Liminal Instruments",
+  "version": "2.0.1",
+  "license": "proprietary",
+  "brand": "Liminal Instruments",
+  "author": "Gerardo Vitale",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "julia",
+      "name": "julia",
+      "description": "Fractal Sequencer",
+      "tags": []
+    }
+  ]
+}

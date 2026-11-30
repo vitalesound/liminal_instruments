@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="40"
+   height="40"
+   viewBox="0 0 10.583333 10.583333"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     style="display:inline">
+    <circle
+       cx="5.291667"
+       cy="5.291667"
+       r="5.2322097"
+       fill="#121212"
+       stroke="#000000"
+       stroke-width="0.118914"
+       id="circle2"
+       style="display:inline" />
+    <circle
+       cx="5.291667"
+       cy="5.291667"
+       r="4.9943819"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="0.237828"
+       opacity="0.12"
+       id="circle3"
+       style="display:inline" />
+    <circle
+       cx="5.2916665"
+       cy="5.2916665"
+       r="4.7565546"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="0.118914"
+       opacity="0.08"
+       id="circle4"
+       style="display:inline" />
+    <rect
+       x="4.7565546"
+       y="0.29728466"
+       width="1.0702248"
+       height="5.3511238"
+       rx="0.53511238"
+       fill="#f4f4f4"
+       id="rect4"
+       style="display:inline;stroke-width:0.118914" />
+    <circle
+       cx="5.291667"
+       cy="5.291667"
+       r="3.3295882"
+       fill="#f4f4f4"
+       id="circle5"
+       style="display:inline;stroke-width:0.118914" />
+    <circle
+       cx="5.291667"
+       cy="5.291667"
+       r="3.3295882"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.178371"
+       opacity="0.15"
+       id="circle6"
+       style="display:inline" />
+    <rect
+       x="4.7565546"
+       y="0.29728466"
+       width="1.0702248"
+       height="5.3511238"
+       rx="0.53511238"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.178371"
+       opacity="0.15"
+       id="rect6"
+       style="display:inline" />
+    <rect
+       x="4.8457398"
+       y="1.724251"
+       width="0.89185393"
+       height="3.8052435"
+       fill="#f4f4f4"
+       id="rect7"
+       style="display:inline;stroke-width:0.118914" />
+  </g>
+</svg>
