@@ -1,0 +1,22 @@
+Parameter Name,Knob/Button,Bloom Old Parameter,Category,Min Value,Max Value,Values / Comment,Default Value,Exponent,Modulable
+max_length,KNOB_length-gate,length,quantising,1,64,in steps (int),16,1,N
+gate,KNOB_length-gate (+ BUTTON_opt),length (shift),sequencing,0.01,0.99,fraction of step distance (1% to 99%),0.5,1,N
+X,KNOB_X-radius,scale,fractal calculation,-1.5,1.5,complex real center,-0.745,1,N
+radius,KNOB_X-radius (+ BUTTON_opt),scale (shift),fractal calculation,0.92,1.04,radial multiplier around Mandelbrot boundary,1,1,N
+order,KNOB_order-shift,order,sequencing,0,6,"up, down, updown, downup, up&down, down&up, random",0 (up),1,N
+shift,KNOB_order-shift (in LATCH),order,sequencing,-1,1,normalized window offset along axis,0.25,1,N
+Y,KNOB_Y,pattern,fractal calculation,-1.5,1.5,complex imag center,0.115,1,N
+width,KNOB_width,div/multi,quantising,0.1,5,in Volts,5,1,N
+zoom,KNOB_zoom,slew,fractal calculation,0.002,3,complex window span,0.35,3,N
+speed,KNOB_speed-cldiv,ratchets,quantising,60,1,in seconds (60s CCW to 1s CW),10,1,N
+clock_divider,KNOB_speed-cldiv (clocked),ratchets,quantising,0,15,"1/16, 3/32, 1/8, 3/16, 1/4, 3/8, 1/2, 3/4, 1, 3/2, 2/1, 3/1, 4/1, 6/1, 8/1, 12/1",8 (1),1,N
+resolution,KNOB_resolution,notes,fractal calculation,100,12000,max iterations (Nmax​),2500,2,N
+base,KNOB_base,root,sequencing,0,5,in Volts (1V/Oct compatible),0,1,Y
+α,KNOB_α,path,sequencing,0,1,normalized Y axis position,0.5,1,Y
+β,KNOB_β,branches,sequencing,0,1,normalized X axis position,0.5,1,Y
+c,KNOB_c,mutation,fractal calculation,0,1,normalized angle θ/2π along boundary,0.5,1,Y
+target,KNOB_target-pos,rate,quantising,0.02,0.98,normalized νtarget​ in SEQUENCER mode,0.5,1,Y
+position,KNOB_target-pos (in LATCH),rate,quantising,0,1,normalized probe coordinate in LATCH mode,0.5,1,Y
+latch,BUTTON_latch,channel,sequencing,0,1,"toggle (0 = SEQUENCER, 1 = LATCH)",0,-,N
+init,BUTTON_init,reset,"sequencing, fr. calcul.",0,1,"momentary trigger (<3s fractal, ≥3s all)",0,-,N
+opt,BUTTON_opt,shift,UI modifier,0,1,momentary hold modifier (LED_opt indicator),0,-,N
